@@ -1,14 +1,6 @@
-<div align="center">
-
 # HungerHeal
 
-**Help surplus food reach people nearby before it goes to waste.**
-
-[Open HungerHeal](https://healhunger.streamlit.app/)
-
-</div>
-
-Restaurants, bakeries, and grocery stores can post available food with its location, quantity, and pickup deadline. NGOs, shelters, and neighbors can find nearby offers on a live map. Expired listings are removed automatically.
+A place for local food donors to share surplus food before it expires. Restaurants and shops post what is available; nearby shelters, NGOs, and neighbors can find offers on a map. [Open the app](https://healhunger.streamlit.app/).
 
 ## Features
 
