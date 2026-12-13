@@ -1,8 +1,6 @@
-# HungerHeal
+# HungerHeal app
 
-HungerHeal connects local food donors with NGOs, shelters, and neighbors. Donors list surplus food with a location, quantity, and expiry time; recipients find active offers on a map.
-
-The app includes location search, food-safety guidance, and automatic expiry. When Firebase is not configured, it runs with sample data in memory.
+The Streamlit app behind HungerHeal. Donors can post surplus food with a location and pickup deadline; recipients can find current offers on a map. It can run with sample data when Firebase is not configured.
 
 ## Run locally
 
